@@ -42,3 +42,8 @@ __screenshots__/
 # System files
 .DS_Store
 Thumbs.db
+
+# Mentor and exercise files
+.claude/
+CLAUDE.md
+EXERCISE.md
